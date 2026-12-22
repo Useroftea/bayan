@@ -1,5 +1,5 @@
 // Written by tools/build.mjs. App files: newest first, saved copy when offline. Texts and fonts: saved copy first, replaced when the texts change.
-const V='2.0.0-db2cf4',D='a198680034',APP='bayan-app',TEXT='bayan-text';
+const V='2.0.0-820308',D='a198680034',APP='bayan-app',TEXT='bayan-text';
 const SHELL=['./','assets/app.js','assets/app.css','assets/icon.svg','manifest.webmanifest','version.json','privacy.html'];
 const FIRST=['core','words','index','sunnah'].map(x=>'data/'+x+'.js?v='+D).concat(["assets/fonts/amiri-arabic-400-normal.woff2","assets/fonts/amiri-arabic-700-normal.woff2","assets/fonts/amiri-quran-arabic-400-normal.woff2","assets/fonts/readex-pro-arabic-wght-normal.woff2","assets/fonts/readex-pro-latin-ext-wght-normal.woff2","assets/fonts/readex-pro-latin-wght-normal.woff2","assets/fonts/reem-kufi-arabic-wght-normal.woff2","assets/fonts/reem-kufi-latin-wght-normal.woff2"]);
 self.addEventListener('install',e=>e.waitUntil((async()=>{await(await caches.open(APP)).addAll(SHELL.map(u=>new Request(u,{cache:'reload'})));const c=await caches.open(TEXT);for(const u of FIRST)if(!await c.match(u))await c.add(u);await self.skipWaiting()})()));
