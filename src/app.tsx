@@ -1,0 +1,17 @@
+// Installing, updating and working offline.
+import {useEffect,useState} from 'preact/hooks';import {toast} from './voice';import {C,watch} from './cloud';
+declare const __VERSION__:string;export const VERSION=typeof __VERSION__==='undefined'?'dev':__VERSION__;
+export const native=!!(window as any).Capacitor?.isNativePlatform?.();const web=!native&&(location.protocol==='https:'||location.hostname==='localhost');
+let ask:any=null,ready=false;const subs=new Set<()=>void>();const tell=()=>subs.forEach(f=>f());const use=()=>{const[,r]=useState(0);useEffect(()=>{const f=()=>r(x=>x+1);subs.add(f);const w=watch(f);return()=>{subs.delete(f);w()}},[])};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;tell()});addEventListener('appinstalled',()=>{ask=null;tell()});
+async function check(){if(!web||VERSION==='dev')return;try{const r=await fetch('version.json',{cache:'no-store'});if(r.ok&&(await r.json()).version!==VERSION){ready=true;tell()}}catch{}}
+export function boot(){if(!web||!('serviceWorker'in navigator))return;navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{const f=()=>{if(document.visibilityState==='visible'){r.update().catch(()=>{});check()}};check();setInterval(f,18e5);document.addEventListener('visibilitychange',f)}).catch(()=>{})}
+export function UpdateBar(){use();return<>{ready&&<p class="notice">A new version of Bayan is ready. <button class="link" onClick={()=>location.reload()}>Update now</button></p>}{C.state==='error'&&<p class="notice">Your progress is not reaching your account. It is safe on this device, and Bayan keeps trying.</p>}</>}
+export const android=/Android/.test(navigator.userAgent)&&!native;
+export const inApp=()=>document.referrer.startsWith('android-app://')||matchMedia('(display-mode: standalone)').matches||native;
+// Set to true when bayan.apk is in the site.
+export const APK=false;
+export function GetApp(){return APK&&android&&!inApp()?<p class="get-app"><a class="btn small" href="bayan.apk" download>Get the Android app</a><span class="muted">Free. Your phone asks once to allow installing from the browser.</span></p>:null}
+export function Install(){use();const[p,sp]=useState(-1);const done=matchMedia('(display-mode: standalone)').matches||native;
+ const all=async()=>{try{const f=await(await fetch('version.json',{cache:'no-store'})).json();sp(0);let n=0;const q=[...f.files];await Promise.all(Array.from({length:4},async()=>{while(q.length){const r=await fetch(q.shift());if(!r.ok)throw 0;await r.blob();sp(++n/f.files.length)}}));toast('Everything is on this device now.')}catch{sp(-1);toast('The download stopped. Check your internet and try again. It continues where it stopped.')}};
+ return<section><h2>This app</h2><p>Version {VERSION}. {done?'Installed. ':''}New versions arrive by themselves when you open the app online.</p>{!done&&!ask&&<p class="muted">To install: on Android, open the browser menu and choose Install app or Add to Home screen. On iPhone, use Safari, Share, Add to Home Screen. On a computer, use the install icon in the address bar of Chrome or Edge.</p>}{web&&<div class="row">{ask&&<button class="btn" onClick={async()=>{const a=ask;ask=null;await a.prompt();tell()}}>Install Bayan</button>}<button class="btn ghost" disabled={p>=0} onClick={all}>{p<0?'Download everything for offline use':p<1?`Downloading ${Math.round(p*100)}%`:'Ready for offline use'}</button></div>}</section>}

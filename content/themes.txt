@@ -1,0 +1,703 @@
+# people|النَّاسُ|People and family|Say who people are and talk about your family.
+أَب|father|آبَاء
+أُمّ|mother|أُمَّهَات
+أَخ|brother|إِخْوَة
+أُخْت|sister|أَخَوَات
+اِبْن|son|أَبْنَاء
+بِنْت|girl, daughter|بَنَات
+وَلَد|boy, child|أَوْلَاد
+طِفْل|small child|أَطْفَال
+رَجُل|man|رِجَال
+اِمْرَأَة|woman|نِسَاء
+زَوْج|husband|أَزْوَاج
+زَوْجَة|wife|زَوْجَات
+جَدّ|grandfather|أَجْدَاد
+جَدَّة|grandmother|جَدَّات
+حَفِيد|grandson|أَحْفَاد
+عَمّ|uncle, father’s brother|أَعْمَام
+عَمَّة|aunt, father’s sister|عَمَّات
+خَال|uncle, mother’s brother|أَخْوَال
+خَالَة|aunt, mother’s sister|خَالَات
+أُسْرَة|family, household|أُسَر
+عَائِلَة|extended family|عَائِلَات
+قَرِيب|relative; near|أَقَارِب
+وَالِد|father, parent|وَالِدُونَ
+وَالِدَة|mother|وَالِدَات
+صَدِيق|friend|أَصْدِقَاء
+جَار|neighbour|جِيرَان
+ضَيْف|guest|ضُيُوف
+شَابّ|young man|شَبَاب
+شَيْخ|old man, scholar|شُيُوخ
+اِسْم|name|أَسْمَاء
+عُمُر|age, life|أَعْمَار
+يَتِيم|orphan|أَيْتَام
+عَرُوس|bride|عَرَائِس
+شَخْص|person|أَشْخَاص
+نَاس|people|
+# body|الجِسْمُ|The body|Name the parts of the body and say what hurts.
+رَأْس|head|رُؤُوس
+وَجْه|face|وُجُوه
+عَيْن|eye|عُيُون
+أُذُن|ear|آذَان
+أَنْف|nose|أُنُوف
+فَم|mouth|أَفْوَاه
+لِسَان|tongue|أَلْسِنَة
+سِنّ|tooth|أَسْنَان
+شَفَة|lip|شِفَاه
+خَدّ|cheek|خُدُود
+شَعْر|hair|
+لِحْيَة|beard|لِحًى
+عُنُق|neck|أَعْنَاق
+كَتِف|shoulder|أَكْتَاف
+صَدْر|chest|صُدُور
+ظَهْر|back|ظُهُور
+بَطْن|belly|بُطُون
+يَد|hand|أَيْدٍ
+ذِرَاع|arm|أَذْرُع
+إِصْبَع|finger|أَصَابِع
+ظُفْر|fingernail|أَظَافِر
+رِجْل|leg, foot|أَرْجُل
+قَدَم|foot|أَقْدَام
+رُكْبَة|knee|رُكَب
+سَاق|shin, leg|سِيقَان
+قَلْب|heart|قُلُوب
+دَم|blood|دِمَاء
+عَظْم|bone|عِظَام
+جِلْد|skin|جُلُود
+جِسْم|body|أَجْسَام
+عَقْل|mind|عُقُول
+رُوح|soul, spirit|أَرْوَاح
+مَرَض|illness|أَمْرَاض
+أَلَم|pain|آلَام
+صِحَّة|health|
+طَبِيب|doctor|أَطِبَّاء
+دَوَاء|medicine|أَدْوِيَة
+مُسْتَشْفَى|hospital|مُسْتَشْفَيَات
+# home|البَيْتُ|At home|Name the rooms and the things around you.
+بَيْت|house|بُيُوت
+دَار|home, abode|دُور
+غُرْفَة|room|غُرَف
+بَاب|door|أَبْوَاب
+نَافِذَة|window|نَوَافِذ
+جِدَار|wall|جُدْرَان
+سَقْف|ceiling, roof|سُقُوف
+أَرْض|floor, earth|أَرَاضٍ
+مَطْبَخ|kitchen|مَطَابِخ
+حَمَّام|bathroom|حَمَّامَات
+حَدِيقَة|garden|حَدَائِق
+مِفْتَاح|key|مَفَاتِيح
+قُفْل|lock|أَقْفَال
+كُرْسِيّ|chair|كَرَاسِيّ
+طَاوِلَة|table|طَاوِلَات
+سَرِير|bed|أَسِرَّة
+وِسَادَة|pillow|وَسَائِد
+غِطَاء|cover, blanket|أَغْطِيَة
+سَجَّادَة|carpet, prayer rug|سَجَاجِيد
+مِصْبَاح|lamp|مَصَابِيح
+مِرْآة|mirror|مَرَايَا
+سَاعَة|clock, hour|سَاعَات
+صُنْدُوق|box|صَنَادِيق
+سُلَّم|ladder, stairs|سَلَالِم
+سِتَار|curtain|سُتُر
+مِكْنَسَة|broom|مَكَانِس
+صَابُون|soap|
+مِنْشَفَة|towel|مَنَاشِف
+ثَلَّاجَة|refrigerator|ثَلَّاجَات
+هَاتِف|telephone|هَوَاتِف
+حَاسُوب|computer|حَوَاسِيب
+نَار|fire|نِيرَان
+كَهْرَبَاء|electricity|
+# food|الطَّعَامُ|Food and drink|Ask for food, eat politely and thank your host.
+طَعَام|food|أَطْعِمَة
+شَرَاب|drink|أَشْرِبَة
+مَاء|water|مِيَاه
+خُبْز|bread|
+لَحْم|meat|لُحُوم
+دَجَاج|chicken|
+سَمَك|fish|أَسْمَاك
+أَرُزّ|rice|
+بَيْض|eggs|
+حَلِيب|milk|
+لَبَن|milk, yoghurt|أَلْبَان
+جُبْن|cheese|أَجْبَان
+زُبْدَة|butter|
+زَيْت|oil|زُيُوت
+مِلْح|salt|أَمْلَاح
+سُكَّر|sugar|
+عَسَل|honey|
+قَهْوَة|coffee|
+شَاي|tea|
+عَصِير|juice|عَصَائِر
+فَاكِهَة|fruit|فَوَاكِه
+تُفَّاح|apples|
+مَوْز|bananas|
+عِنَب|grapes|أَعْنَاب
+تَمْر|dates|تُمُور
+بُرْتُقَال|oranges|
+رُمَّان|pomegranates|
+خُضْرَوَات|vegetables|
+بَصَل|onions|
+ثُوم|garlic|
+طَمَاطِم|tomatoes|
+بَطَاطِس|potatoes|
+خِيَار|cucumbers|
+عَدَس|lentils|
+حَسَاء|soup|
+فُطُور|breakfast|
+غَدَاء|lunch|أَغْدِيَة
+عَشَاء|dinner|أَعْشِيَة
+صَحْن|plate|صُحُون
+كُوب|cup|أَكْوَاب
+مِلْعَقَة|spoon|مَلَاعِق
+سِكِّين|knife|سَكَاكِين
+شَوْكَة|fork, thorn|شُوَك
+قِدْر|cooking pot|قُدُور
+لَذِيذ|delicious|
+جَائِع|hungry|جِيَاع
+عَطْشَان|thirsty|عِطَاش
+# nature|الطَّبِيعَةُ|Sky, earth and weather|Describe the world outside, as the Qur’an often does.
+سَمَاء|sky|سَمَاوَات
+شَمْس|sun|شُمُوس
+قَمَر|moon|أَقْمَار
+هِلَال|crescent moon|أَهِلَّة
+نَجْم|star|نُجُوم
+سَحَاب|clouds|سُحُب
+مَطَر|rain|أَمْطَار
+رِيح|wind|رِيَاح
+بَرْق|lightning|بُرُوق
+رَعْد|thunder|رُعُود
+ثَلْج|snow, ice|ثُلُوج
+بَحْر|sea|بِحَار
+نَهْر|river|أَنْهَار
+جَبَل|mountain|جِبَال
+وَادٍ|valley|أَوْدِيَة
+صَحْرَاء|desert|صَحَارَى
+رَمْل|sand|رِمَال
+حَجَر|stone|أَحْجَار
+تُرَاب|soil, dust|أَتْرِبَة
+شَجَرَة|tree|أَشْجَار
+وَرَقَة|leaf, sheet of paper|أَوْرَاق
+غُصْن|branch|أَغْصَان
+زَهْرَة|flower|أَزْهَار
+ثَمَرَة|a fruit|ثِمَار
+عُشْب|grass|أَعْشَاب
+بِذْرَة|seed|بُذُور
+نَخْلَة|palm tree|نَخِيل
+غَابَة|forest|غَابَات
+جَزِيرَة|island|جُزُر
+شَاطِئ|shore, beach|شَوَاطِئ
+بِئْر|well|آبَار
+ظِلّ|shade|ظِلَال
+نُور|light|أَنْوَار
+ظَلَام|darkness|
+حَرّ|heat|
+بَرْد|cold|
+هَوَاء|air|
+طَقْس|weather|
+# animals|الحَيَوَانَاتُ|Animals|Many of these name whole surahs.
+حَيَوَان|animal|حَيَوَانَات
+أَسَد|lion|أُسُود
+فِيل|elephant|أَفْيَال
+جَمَل|camel|جِمَال
+نَاقَة|she-camel|نُوق
+حِصَان|horse|أَحْصِنَة
+حِمَار|donkey|حَمِير
+بَقَرَة|cow|بَقَرَات
+ثَوْر|bull|ثِيرَان
+خَرُوف|sheep|خِرَاف
+مَاعِز|goat|مَوَاعِز
+كَلْب|dog|كِلَاب
+قِطَّة|cat|قِطَط
+ذِئْب|wolf|ذِئَاب
+ثَعْلَب|fox|ثَعَالِب
+قِرْد|monkey|قُرُود
+أَرْنَب|rabbit|أَرَانِب
+فَأْر|mouse|فِئْرَان
+حَيَّة|snake|حَيَّات
+طَائِر|bird|طُيُور
+غُرَاب|crow|غِرْبَان
+حَمَامَة|dove|حَمَام
+دِيك|rooster|دُيُوك
+دَجَاجَة|hen|دَجَاجَات
+نَحْلَة|bee|نَحْل
+نَمْلَة|ant|نَمْل
+ذُبَابَة|fly|ذُبَاب
+بَعُوضَة|mosquito|بَعُوض
+عَنْكَبُوت|spider|عَنَاكِب
+فَرَاشَة|butterfly|فَرَاشَات
+ضِفْدَع|frog|ضَفَادِع
+حُوت|whale|حِيتَان
+جَنَاح|wing|أَجْنِحَة
+ذَيْل|tail|ذُيُول
+# colours|الأَلْوَانُ|Colours|Each colour has a masculine and a feminine form.
+لَوْن|colour|أَلْوَان
+أَبْيَض|white (m)|بِيض
+بَيْضَاء|white (f)|بِيض
+أَسْوَد|black (m)|سُود
+سَوْدَاء|black (f)|سُود
+أَحْمَر|red (m)|حُمْر
+حَمْرَاء|red (f)|حُمْر
+أَخْضَر|green (m)|خُضْر
+خَضْرَاء|green (f)|خُضْر
+أَصْفَر|yellow (m)|صُفْر
+صَفْرَاء|yellow (f)|صُفْر
+أَزْرَق|blue (m)|زُرْق
+زَرْقَاء|blue (f)|زُرْق
+بُنِّيّ|brown|
+رَمَادِيّ|grey|
+وَرْدِيّ|pink|
+بَنَفْسَجِيّ|purple|
+بُرْتُقَالِيّ|orange|
+ذَهَبِيّ|golden|
+فِضِّيّ|silver|
+فَاتِح|light in colour|
+غَامِق|dark in colour|
+# numbers|الأَعْدَادُ|Numbers|Count, tell the price and say how many.
+صِفْر|zero|أَصْفَار
+وَاحِد|one|
+اِثْنَان|two|
+ثَلَاثَة|three|
+أَرْبَعَة|four|
+خَمْسَة|five|
+سِتَّة|six|
+سَبْعَة|seven|
+ثَمَانِيَة|eight|
+تِسْعَة|nine|
+عَشَرَة|ten|
+أَحَدَ عَشَرَ|eleven|
+اِثْنَا عَشَرَ|twelve|
+عِشْرُونَ|twenty|
+ثَلَاثُونَ|thirty|
+أَرْبَعُونَ|forty|
+خَمْسُونَ|fifty|
+سِتُّونَ|sixty|
+سَبْعُونَ|seventy|
+ثَمَانُونَ|eighty|
+تِسْعُونَ|ninety|
+مِئَة|hundred|مِئَات
+أَلْف|thousand|آلَاف
+مِلْيُون|million|مَلَايِين
+أَوَّل|first|أَوَائِل
+ثَانٍ|second|
+ثَالِث|third|
+رَابِع|fourth|
+خَامِس|fifth|
+نِصْف|half|أَنْصَاف
+ثُلُث|one third|أَثْلَاث
+رُبُع|one quarter|أَرْبَاع
+عَدَد|number|أَعْدَاد
+# time|الوَقْتُ|Time|Say when things happen.
+وَقْت|time|أَوْقَات
+يَوْم|day|أَيَّام
+لَيْل|night|لَيَالٍ
+نَهَار|daytime|
+صَبَاح|morning|
+مَسَاء|evening|
+فَجْر|dawn|
+ظُهْر|noon|
+عَصْر|afternoon|
+مَغْرِب|sunset|
+أُسْبُوع|week|أَسَابِيع
+شَهْر|month|أَشْهُر
+سَنَة|year|سَنَوَات
+عَام|year|أَعْوَام
+دَقِيقَة|minute|دَقَائِق
+ثَانِيَة|a second|ثَوَانٍ
+الآنَ|now|
+اليَوْمَ|today|
+أَمْسِ|yesterday|
+غَدًا|tomorrow|
+قَبْلَ|before|
+بَعْدَ|after|
+دَائِمًا|always|
+أَحْيَانًا|sometimes|
+أَبَدًا|never, ever|
+مُبَكِّرًا|early|
+مُتَأَخِّرًا|late|
+قَرِيبًا|soon|
+فَصْل|season, chapter|فُصُول
+رَبِيع|spring|
+صَيْف|summer|
+خَرِيف|autumn|
+شِتَاء|winter|
+تَارِيخ|date, history|تَوَارِيخ
+يَوْمُ الجُمُعَةِ|Friday|
+يَوْمُ السَّبْتِ|Saturday|
+يَوْمُ الأَحَدِ|Sunday|
+يَوْمُ الاِثْنَيْنِ|Monday|
+يَوْمُ الثُّلَاثَاءِ|Tuesday|
+يَوْمُ الأَرْبِعَاءِ|Wednesday|
+يَوْمُ الخَمِيسِ|Thursday|
+# worship|العِبَادَةُ|The masjid and worship|Words you hear every day in the masjid.
+مَسْجِد|mosque|مَسَاجِد
+صَلَاة|prayer|صَلَوَات
+أَذَان|call to prayer|
+إِقَامَة|second call, standing for prayer|
+وُضُوء|ablution|
+رُكُوع|bowing|
+سُجُود|prostration|
+دُعَاء|supplication|أَدْعِيَة
+ذِكْر|remembrance of Allah|أَذْكَار
+قُرْآن|Qur’an|
+سُورَة|chapter of the Qur’an|سُوَر
+آيَة|verse, sign|آيَات
+حَدِيث|hadith, speech|أَحَادِيث
+سُنَّة|way of the Prophet ﷺ|سُنَن
+نَبِيّ|prophet|أَنْبِيَاء
+رَسُول|messenger|رُسُل
+مَلَك|angel|مَلَائِكَة
+إِمَام|leader, imam|أَئِمَّة
+مُؤَذِّن|one who calls to prayer|مُؤَذِّنُونَ
+خَطِيب|speaker, preacher|خُطَبَاء
+مِنْبَر|pulpit|مَنَابِر
+مِحْرَاب|prayer niche|مَحَارِيب
+قِبْلَة|direction of prayer|
+صَوْم|fasting|
+زَكَاة|obligatory charity|
+صَدَقَة|voluntary charity|صَدَقَات
+حَجّ|pilgrimage|
+عُمْرَة|lesser pilgrimage|
+كَعْبَة|the Kaʿbah|
+عِيد|festival|أَعْيَاد
+إِيمَان|faith|
+إِسْلَام|submission to Allah, Islam|
+تَوْبَة|repentance|
+أَجْر|reward|أُجُور
+ذَنْب|sin|ذُنُوب
+جَنَّة|garden, Paradise|جَنَّات
+جَهَنَّم|Hell|
+حَلَال|lawful|
+حَرَام|unlawful, sacred|
+بَرَكَة|blessing|بَرَكَات
+رَحْمَة|mercy|
+# study|الدِّرَاسَةُ|Learning and books|Ask questions in class and talk about what you read.
+كِتَاب|book|كُتُب
+قَلَم|pen|أَقْلَام
+دَفْتَر|notebook|دَفَاتِر
+وَرَق|paper|أَوْرَاق
+مَدْرَسَة|school|مَدَارِس
+جَامِعَة|university|جَامِعَات
+مَكْتَبَة|library, bookshop|مَكْتَبَات
+مَكْتَب|desk, office|مَكَاتِب
+مُعَلِّم|teacher|مُعَلِّمُونَ
+أُسْتَاذ|professor, teacher|أَسَاتِذَة
+طَالِب|student|طُلَّاب
+عَالِم|scholar|عُلَمَاء
+دَرْس|lesson|دُرُوس
+سُؤَال|question|أَسْئِلَة
+جَوَاب|answer|أَجْوِبَة
+اِمْتِحَان|exam|اِمْتِحَانَات
+وَاجِب|homework, duty|وَاجِبَات
+كَلِمَة|word|كَلِمَات
+جُمْلَة|sentence|جُمَل
+حَرْف|letter|حُرُوف
+صَفْحَة|page|صَفَحَات
+سَطْر|line of text|أَسْطُر
+مَعْنًى|meaning|مَعَانٍ
+لُغَة|language|لُغَات
+عِلْم|knowledge|عُلُوم
+قِصَّة|story|قِصَص
+خَطّ|handwriting, line|خُطُوط
+مُعْجَم|dictionary|مَعَاجِم
+تَرْجَمَة|translation|تَرْجَمَات
+مِثَال|example|أَمْثِلَة
+خَطَأ|mistake|أَخْطَاء
+صَحِيح|correct, sound|
+سَهْل|easy|
+صَعْب|difficult|
+فَصْلٌ دِرَاسِيّ|classroom|
+سَبُّورَة|board|سَبُّورَات
+# city|المَدِينَةُ|City and travel|Find your way, take a bus and book a room.
+مَدِينَة|city|مُدُن
+قَرْيَة|village|قُرًى
+بَلَد|country, land|بِلَاد
+شَارِع|street|شَوَارِع
+طَرِيق|road, way|طُرُق
+سُوق|market|أَسْوَاق
+دُكَّان|shop|دَكَاكِين
+مَطْعَم|restaurant|مَطَاعِم
+فُنْدُق|hotel|فَنَادِق
+مَطَار|airport|مَطَارَات
+مَحَطَّة|station|مَحَطَّات
+سَيَّارَة|car|سَيَّارَات
+حَافِلَة|bus|حَافِلَات
+قِطَار|train|قِطَارَات
+طَائِرَة|aeroplane|طَائِرَات
+سَفِينَة|ship|سُفُن
+دَرَّاجَة|bicycle|دَرَّاجَات
+سَفَر|travel, journey|أَسْفَار
+مُسَافِر|traveller|مُسَافِرُونَ
+حَقِيبَة|bag|حَقَائِب
+تَذْكِرَة|ticket|تَذَاكِر
+جَوَازُ سَفَرٍ|passport|
+خَرِيطَة|map|خَرَائِط
+جِسْر|bridge|جُسُور
+مَبْنًى|building|مَبَانٍ
+بَرِيد|post, mail|
+شُرْطَة|police|
+يَمِين|right side|
+يَسَار|left side|
+أَمَامَ|in front of|
+خَلْفَ|behind|
+فَوْقَ|above|
+تَحْتَ|under|
+بَيْنَ|between|
+هُنَا|here|
+هُنَاكَ|there|
+قَرِيب مِنْ|near to|
+بَعِيد|far|
+# work|العَمَلُ وَالمَالُ|Work and money|Say what you do, buy and sell.
+عَمَل|work, deed|أَعْمَال
+وَظِيفَة|job|وَظَائِف
+مُوَظَّف|employee|مُوَظَّفُونَ
+عَامِل|worker|عُمَّال
+مُدِير|manager|مُدِيرُونَ
+شَرِكَة|company|شَرِكَات
+مُهَنْدِس|engineer|مُهَنْدِسُونَ
+مُحَامٍ|lawyer|مُحَامُونَ
+قَاضٍ|judge|قُضَاة
+تَاجِر|trader|تُجَّار
+فَلَّاح|farmer|فَلَّاحُونَ
+نَجَّار|carpenter|نَجَّارُونَ
+خَبَّاز|baker|خَبَّازُونَ
+خَيَّاط|tailor|خَيَّاطُونَ
+سَائِق|driver|سَائِقُونَ
+طَبَّاخ|cook|طَبَّاخُونَ
+كَاتِب|writer|كُتَّاب
+جُنْدِيّ|soldier|جُنُود
+مَلِك|king|مُلُوك
+وَزِير|minister|وُزَرَاء
+مَال|money, wealth|أَمْوَال
+ثَمَن|price|أَثْمَان
+رَخِيص|cheap|
+غَالٍ|expensive|
+دَيْن|debt|دُيُون
+أُجْرَة|wage, fare|أُجُور
+بَيْع|selling|بُيُوع
+شِرَاء|buying|
+غَنِيّ|rich|أَغْنِيَاء
+فَقِير|poor|فُقَرَاء
+هَدِيَّة|gift|هَدَايَا
+مَصْنَع|factory|مَصَانِع
+مَزْرَعَة|farm|مَزَارِع
+# clothes|المَلَابِسُ|Clothes|Say what you wear and choose in a shop.
+مَلَابِس|clothes|
+ثَوْب|garment|ثِيَاب
+قَمِيص|shirt|قُمْصَان
+سِرْوَال|trousers|سَرَاوِيل
+عِمَامَة|turban|عَمَائِم
+قَلَنْسُوَة|cap|قَلَانِس
+حِجَاب|veil, screen|حُجُب
+خِمَار|head covering|خُمُر
+عَبَاءَة|cloak|عَبَاءَات
+حِذَاء|shoe|أَحْذِيَة
+نَعْل|sandal|نِعَال
+جَوْرَب|sock|جَوَارِب
+مِعْطَف|coat|مَعَاطِف
+حِزَام|belt|أَحْزِمَة
+خَاتَم|ring|خَوَاتِم
+سِوَار|bracelet|أَسَاوِر
+قُطْن|cotton|أَقْطَان
+صُوف|wool|أَصْوَاف
+حَرِير|silk|
+جَيْب|pocket|جُيُوب
+نَظَّارَة|glasses|نَظَّارَات
+نَظِيف|clean|
+وَسِخ|dirty|
+# describe|الصِّفَاتُ|Describing things|Learn them in pairs of opposites.
+كَبِير|big|كِبَار
+صَغِير|small|صِغَار
+طَوِيل|long, tall|طِوَال
+قَصِير|short|قِصَار
+جَدِيد|new|جُدُد
+قَدِيم|old, ancient|قُدَمَاء
+جَمِيل|beautiful|
+قَبِيح|ugly|
+حَسَن|good|حِسَان
+سَيِّئ|bad|
+قَوِيّ|strong|أَقْوِيَاء
+ضَعِيف|weak|ضُعَفَاء
+سَرِيع|fast|
+بَطِيء|slow|
+حَارّ|hot|
+بَارِد|cold|
+ثَقِيل|heavy|
+خَفِيف|light in weight|
+وَاسِع|wide|
+ضَيِّق|narrow|
+كَثِير|many, much|
+قَلِيل|few, little|
+مَفْتُوح|open|
+مُغْلَق|closed|
+مَمْلُوء|full|
+فَارِغ|empty|
+نَافِع|useful|
+ضَارّ|harmful|
+صَادِق|truthful|
+كَاذِب|liar, lying|
+كَرِيم|generous, noble|كُرَمَاء
+بَخِيل|miserly|بُخَلَاء
+شُجَاع|brave|شُجْعَان
+جَبَان|coward|جُبَنَاء
+ذَكِيّ|clever|أَذْكِيَاء
+مُجْتَهِد|hard-working|مُجْتَهِدُونَ
+كَسْلَان|lazy|كُسَالَى
+مَشْهُور|famous|
+مُهِمّ|important|
+حُلْو|sweet|
+مُرّ|bitter|
+حَيّ|alive|أَحْيَاء
+مَيِّت|dead|أَمْوَات
+# feelings|المَشَاعِرُ|Feelings|Say how you feel and ask others.
+سَعِيد|happy|سُعَدَاء
+حَزِين|sad|
+غَاضِب|angry|
+خَائِف|afraid|
+مُتْعَب|tired|
+مَرِيض|ill|مَرْضَى
+مَشْغُول|busy|
+مَسْرُور|pleased|
+فَرَح|joy|أَفْرَاح
+حُزْن|sadness|أَحْزَان
+خَوْف|fear|
+غَضَب|anger|
+حُبّ|love|
+كُرْه|hatred|
+أَمَل|hope|آمَال
+صَبْر|patience|
+شُكْر|thanks|
+حَيَاء|modesty|
+نَدَم|regret|
+رَاحَة|rest, comfort|
+قَلَق|worry|
+ثِقَة|trust|
+شَوْق|longing|أَشْوَاق
+سَلَام|peace|
+# verbs1|أَفْعَالٌ يَوْمِيَّةٌ|Everyday verbs|Each is shown as: he did, he does.
+كَتَبَ، يَكْتُبُ|to write|
+قَرَأَ، يَقْرَأُ|to read|
+ذَهَبَ، يَذْهَبُ|to go|
+جَاءَ، يَجِيءُ|to come|
+رَجَعَ، يَرْجِعُ|to return|
+دَخَلَ، يَدْخُلُ|to enter|
+خَرَجَ، يَخْرُجُ|to go out|
+جَلَسَ، يَجْلِسُ|to sit|
+قَامَ، يَقُومُ|to stand up|
+وَقَفَ، يَقِفُ|to stop, to stand|
+مَشَى، يَمْشِي|to walk|
+جَرَى، يَجْرِي|to run, to flow|
+أَكَلَ، يَأْكُلُ|to eat|
+شَرِبَ، يَشْرَبُ|to drink|
+نَامَ، يَنَامُ|to sleep|
+اِسْتَيْقَظَ، يَسْتَيْقِظُ|to wake up|
+لَبِسَ، يَلْبَسُ|to wear|
+غَسَلَ، يَغْسِلُ|to wash|
+فَتَحَ، يَفْتَحُ|to open|
+أَغْلَقَ، يُغْلِقُ|to close|
+طَبَخَ، يَطْبُخُ|to cook|
+لَعِبَ، يَلْعَبُ|to play|
+عَمِلَ، يَعْمَلُ|to work|
+سَكَنَ، يَسْكُنُ|to live in a place|
+سَافَرَ، يُسَافِرُ|to travel|
+وَصَلَ، يَصِلُ|to arrive|
+رَكِبَ، يَرْكَبُ|to ride|
+نَزَلَ، يَنْزِلُ|to go down|
+صَعِدَ، يَصْعَدُ|to go up|
+حَمَلَ، يَحْمِلُ|to carry|
+وَضَعَ، يَضَعُ|to put|
+أَخَذَ، يَأْخُذُ|to take|
+أَعْطَى، يُعْطِي|to give|
+اِشْتَرَى، يَشْتَرِي|to buy|
+بَاعَ، يَبِيعُ|to sell|
+دَفَعَ، يَدْفَعُ|to pay, to push|
+كَسَرَ، يَكْسِرُ|to break|
+قَطَعَ، يَقْطَعُ|to cut|
+بَنَى، يَبْنِي|to build|
+زَارَ، يَزُورُ|to visit|
+# verbs2|القَوْلُ وَالفِكْرُ|Verbs of speech and thought|The verbs that carry hadith and conversation.
+قَالَ، يَقُولُ|to say|
+تَكَلَّمَ، يَتَكَلَّمُ|to speak|
+سَأَلَ، يَسْأَلُ|to ask|
+أَجَابَ، يُجِيبُ|to answer|
+سَمِعَ، يَسْمَعُ|to hear|
+رَأَى، يَرَى|to see|
+نَظَرَ، يَنْظُرُ|to look|
+عَرَفَ، يَعْرِفُ|to know, to recognise|
+عَلِمَ، يَعْلَمُ|to know|
+فَهِمَ، يَفْهَمُ|to understand|
+تَعَلَّمَ، يَتَعَلَّمُ|to learn|
+عَلَّمَ، يُعَلِّمُ|to teach|
+دَرَسَ، يَدْرُسُ|to study|
+حَفِظَ، يَحْفَظُ|to memorise, to guard|
+نَسِيَ، يَنْسَى|to forget|
+تَذَكَّرَ، يَتَذَكَّرُ|to remember|
+فَكَّرَ، يُفَكِّرُ|to think|
+ظَنَّ، يَظُنُّ|to suppose|
+أَرَادَ، يُرِيدُ|to want|
+أَحَبَّ، يُحِبُّ|to love|
+كَرِهَ، يَكْرَهُ|to hate|
+خَافَ، يَخَافُ|to fear|
+ضَحِكَ، يَضْحَكُ|to laugh|
+بَكَى، يَبْكِي|to weep|
+شَكَرَ، يَشْكُرُ|to thank|
+سَاعَدَ، يُسَاعِدُ|to help|
+طَلَبَ، يَطْلُبُ|to ask for, to seek|
+وَجَدَ، يَجِدُ|to find|
+فَقَدَ، يَفْقِدُ|to lose|
+بَدَأَ، يَبْدَأُ|to begin|
+اِنْتَهَى، يَنْتَهِي|to end|
+اِسْتَطَاعَ، يَسْتَطِيعُ|to be able|
+حَاوَلَ، يُحَاوِلُ|to try|
+اِنْتَظَرَ، يَنْتَظِرُ|to wait|
+أَرْسَلَ، يُرْسِلُ|to send|
+دَعَا، يَدْعُو|to call, to supplicate|
+وَعَدَ، يَعِدُ|to promise|
+صَدَقَ، يَصْدُقُ|to tell the truth|
+كَذَبَ، يَكْذِبُ|to lie|
+غَفَرَ، يَغْفِرُ|to forgive|
+# small|الأَدَوَاتُ|Small words that hold sentences|Learn these first. They are in every sentence.
+أَنَا|I|
+أَنْتَ|you (m)|
+أَنْتِ|you (f)|
+هُوَ|he|
+هِيَ|she|
+نَحْنُ|we|
+أَنْتُمْ|you (many)|
+هُمْ|they|
+هَذَا|this (m)|
+هَذِهِ|this (f)|
+ذَلِكَ|that (m)|
+تِلْكَ|that (f)|
+هَؤُلَاءِ|these|
+مَنْ|who?|
+مَا|what?|
+مَاذَا|what? (before a verb)|
+أَيْنَ|where?|
+مَتَى|when?|
+كَيْفَ|how?|
+لِمَاذَا|why?|
+كَمْ|how many?|
+أَيّ|which?|
+هَلْ|makes a yes or no question|
+نَعَمْ|yes|
+لَا|no|
+فِي|in|
+عَلَى|on|
+مِنْ|from|
+إِلَى|to|
+عَنْ|about|
+مَعَ|with|
+عِنْدَ|at, with|
+لِأَنَّ|because|
+لَكِنْ|but|
+أَوْ|or|
+ثُمَّ|then|
+أَيْضًا|also|
+فَقَطْ|only|
+جِدًّا|very|
+كُلّ|every, all|
+بَعْض|some|
+رُبَّمَا|perhaps|
+مِنْ فَضْلِكَ|please|
+شُكْرًا|thank you|
+عَفْوًا|you are welcome, excuse me|

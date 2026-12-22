@@ -1,0 +1,21 @@
+{
+  "name": "bayan",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Learn Arabic through the Qur'an, hadith and the books of the scholars",
+  "license": "GPL-2.0-only",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/test.mjs",
+    "data": "python3 tools/build_data.py",
+    "check": "tsc -p ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "preact": "^10.24.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0"
+  }
+}

@@ -1,0 +1,7 @@
+sources
+sources/
+node_modules/
+docs/shots/
+*.keystore
+.env
+__pycache__/

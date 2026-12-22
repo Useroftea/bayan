@@ -1,0 +1,57 @@
+people|هَذَا أَبِي، وَهَذِهِ أُمِّي.|This is my father, and this is my mother.
+people|كَمْ أَخًا لَكَ؟|How many brothers do you have?
+people|لِي أَخَوَانِ وَأُخْتٌ وَاحِدَةٌ.|I have two brothers and one sister.
+body|رَأْسِي يُؤْلِمُنِي.|My head hurts.
+body|اِغْسِلْ يَدَيْكَ قَبْلَ الطَّعَامِ.|Wash your hands before food.
+body|أَيْنَ يُوجَدُ الطَّبِيبُ؟|Where is the doctor?
+home|بَيْتُنَا صَغِيرٌ وَجَمِيلٌ.|Our house is small and beautiful.
+home|اِفْتَحِ البَابَ مِنْ فَضْلِكَ.|Open the door, please.
+home|المِفْتَاحُ عَلَى الطَّاوِلَةِ.|The key is on the table.
+food|أُرِيدُ كُوبًا مِنَ المَاءِ.|I want a cup of water.
+food|بِسْمِ اللَّهِ، كُلْ بِيَمِينِكَ.|In the name of Allah, eat with your right hand.
+food|الطَّعَامُ لَذِيذٌ، شُكْرًا.|The food is delicious, thank you.
+nature|الشَّمْسُ وَالقَمَرُ آيَتَانِ مِنْ آيَاتِ اللَّهِ.|The sun and the moon are two of Allah’s signs.
+nature|نَزَلَ المَطَرُ فِي اللَّيْلِ.|Rain fell in the night.
+nature|الطَّقْسُ حَارٌّ اليَوْمَ.|The weather is hot today.
+animals|فِي المَزْرَعَةِ بَقَرَةٌ وَحِصَانٌ.|On the farm there is a cow and a horse.
+animals|النَّحْلَةُ تَصْنَعُ العَسَلَ.|The bee makes honey.
+animals|رَأَيْتُ طَائِرًا عَلَى الشَّجَرَةِ.|I saw a bird on the tree.
+colours|السَّمَاءُ زَرْقَاءُ.|The sky is blue.
+colours|عِنْدِي ثَوْبٌ أَبْيَضُ.|I have a white garment.
+colours|مَا لَوْنُ سَيَّارَتِكَ؟|What colour is your car?
+numbers|عِنْدِي خَمْسَةُ كُتُبٍ.|I have five books.
+numbers|كَمِ السَّاعَةُ الآنَ؟|What time is it now?
+numbers|نُصَلِّي خَمْسَ صَلَوَاتٍ فِي اليَوْمِ.|We pray five prayers a day.
+time|أَسْتَيْقِظُ قَبْلَ الفَجْرِ.|I wake up before dawn.
+time|سَأَزُورُكَ غَدًا إِنْ شَاءَ اللَّهُ.|I will visit you tomorrow, if Allah wills.
+time|مَاذَا فَعَلْتَ أَمْسِ؟|What did you do yesterday?
+worship|أَذَّنَ المُؤَذِّنُ لِصَلَاةِ العَصْرِ.|The muezzin called for the ʿAṣr prayer.
+worship|أَيْنَ مَكَانُ الوُضُوءِ؟|Where is the place for ablution?
+worship|اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي.|O Allah, forgive me and have mercy on me.
+study|مَا مَعْنَى هَذِهِ الكَلِمَةِ؟|What does this word mean?
+study|قَرَأْتُ ثَلَاثَ صَفَحَاتٍ.|I read three pages.
+study|عِنْدِي سُؤَالٌ يَا أُسْتَاذُ.|I have a question, teacher.
+city|كَيْفَ أَذْهَبُ إِلَى المَسْجِدِ؟|How do I go to the mosque?
+city|المَحَطَّةُ قَرِيبَةٌ مِنْ هُنَا.|The station is near here.
+city|سَافَرْنَا بِالطَّائِرَةِ.|We travelled by plane.
+work|بِكَمْ هَذَا؟|How much is this?
+work|أَعْمَلُ فِي شَرِكَةٍ صَغِيرَةٍ.|I work in a small company.
+work|هَذَا غَالٍ جِدًّا.|This is very expensive.
+clothes|أُرِيدُ قَمِيصًا أَزْرَقَ.|I want a blue shirt.
+clothes|اِلْبَسْ مِعْطَفَكَ، الجَوُّ بَارِدٌ.|Wear your coat, the weather is cold.
+clothes|هَذَا الحِذَاءُ ضَيِّقٌ.|This shoe is tight.
+describe|الكِتَابُ جَدِيدٌ وَالقَلَمُ قَدِيمٌ.|The book is new and the pen is old.
+describe|هُوَ رَجُلٌ كَرِيمٌ.|He is a generous man.
+describe|الدَّرْسُ سَهْلٌ وَنَافِعٌ.|The lesson is easy and useful.
+feelings|أَنَا سَعِيدٌ بِلِقَائِكَ.|I am happy to meet you.
+feelings|لَا تَحْزَنْ، إِنَّ اللَّهَ مَعَنَا.|Do not grieve, Allah is with us.
+feelings|هَلْ أَنْتَ مُتْعَبٌ؟|Are you tired?
+verbs1|ذَهَبْتُ إِلَى السُّوقِ وَاشْتَرَيْتُ خُبْزًا.|I went to the market and bought bread.
+verbs1|يَكْتُبُ الطَّالِبُ الدَّرْسَ.|The student writes the lesson.
+verbs1|نَجْلِسُ فِي المَسْجِدِ بَعْدَ الصَّلَاةِ.|We sit in the mosque after the prayer.
+verbs2|لَا أَفْهَمُ، أَعِدْ مِنْ فَضْلِكَ.|I do not understand, please repeat.
+verbs2|أُحِبُّ اللُّغَةَ العَرَبِيَّةَ.|I love the Arabic language.
+verbs2|سَأَلْتُ المُعَلِّمَ فَأَجَابَنِي.|I asked the teacher and he answered me.
+small|مَنْ هَذَا؟ هَذَا صَدِيقِي.|Who is this? This is my friend.
+small|أَيْنَ أَنْتَ؟ أَنَا فِي البَيْتِ.|Where are you? I am at home.
+small|لِمَاذَا تَدْرُسُ؟ لِأَنَّ العِلْمَ نُورٌ.|Why do you study? Because knowledge is light.
