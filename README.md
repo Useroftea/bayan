@@ -24,6 +24,10 @@ npm run check && npm test && npm run build
 
 The guide text is in `src/guide-text.ts`. For the PDF, serve the folder on port 8099, then run `tools/shots.py`, `tools/guide_pdf.mjs` and `tools/print_guide.py`.
 
+## The Android app
+
+`android` holds a small app that opens the website full screen in Chrome, so it updates with the site. `.github/workflows/android.yml` builds it without a signature. The owner signs it with a private key that is not in this repository and saves it as `bayan.apk`. For a new version, raise `versionCode` in `android/app/build.gradle`.
+
 ## The database
 
 Accounts and progress are in Supabase. `supabase/bayan_core.sql` makes every table and rule, and `supabase/functions/join` creates accounts for people with an invitation code. The address and the public key are in `src/cloud.ts`. The public key is meant to be public: the rules in the database decide who sees what.

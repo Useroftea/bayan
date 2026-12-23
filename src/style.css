@@ -191,4 +191,4 @@ p>.link{display:inline;min-height:0}
 @media(min-width:761px) and (max-width:1000px){.hero{grid-template-columns:minmax(0,1fr) 290px;gap:28px!important}}
 .head .title{line-height:1.65}.row:has(>label){align-items:flex-end}.row:has(>label) .btn{align-self:flex-end}
 @media(min-width:761px){.door aside{position:sticky;top:0;height:100dvh}}
-.get-app{display:flex;gap:14px;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+.get-app{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:18px}.get-app .btn{justify-self:start;white-space:nowrap}

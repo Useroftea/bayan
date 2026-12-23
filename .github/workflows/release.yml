@@ -24,7 +24,7 @@ jobs:
       - run: npm run build
       - run: |
           mkdir site
-          cp -r index.html privacy.html guide.pdf manifest.webmanifest version.json sw.js assets data voice LICENSE SOURCES.md site/
+          cp -r index.html privacy.html guide.pdf bayan.apk manifest.webmanifest version.json sw.js assets data voice LICENSE SOURCES.md site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
