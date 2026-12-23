@@ -5,3 +5,5 @@ docs/shots/
 *.keystore
 .env
 __pycache__/
+android/.gradle/
+android/**/build/

@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+// The app opens the website full screen in Chrome, so sign-in, sound and the microphone work and updates arrive with the site.
+def host = 'useroftea.github.io'
+def start = '/bayan/'
+android {
+    namespace 'com.nouswake.bayan'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.nouswake.bayan'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '2.0'
+        manifestPlaceholders = [host: host, start: start]
+        resValue 'string', 'launch', "https://${host}${start}"
+    }
+    buildFeatures { resValues true }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0' }

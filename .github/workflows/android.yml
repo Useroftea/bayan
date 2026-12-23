@@ -1,0 +1,26 @@
+# Builds the Android app without a signature. The owner signs it with a private key that is never uploaded.
+name: Android
+on:
+  workflow_dispatch:
+  push:
+    paths: [android/**, .github/workflows/android.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.10.2
+      - run: gradle -p android :app:assembleRelease --no-daemon
+      - run: |
+          cp android/app/build/outputs/apk/release/app-release-unsigned.apk bayan-unsigned.apk
+          gh release create "android-build-${{ github.run_number }}" bayan-unsigned.apk --prerelease --title "Android build ${{ github.run_number }}, unsigned" --notes "For signing only. Install the app from the website."
+        env:
+          GH_TOKEN: ${{ github.token }}
